@@ -65,7 +65,6 @@ export const processSerialData = (
     };
     dataLogger.onDataReading(packetReading);
 
-    totalPackets++;
     if (interval > DataConfig.screenUpdateInterval) {
       interval = 0;
       updateReadingStateFunction(reading);
